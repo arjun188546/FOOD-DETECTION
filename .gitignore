@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Environment
+.env
+
+# Databases
+*.db
+*.db-journal
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+ff.txt
+.DS_Store
+Thumbs.db
